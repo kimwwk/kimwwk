@@ -1,0 +1,3 @@
+# Internal repo-metadata tooling — never publish to the public profile repo.
+# Only README.md (the profile bio) is meant to be public.
+internal/
